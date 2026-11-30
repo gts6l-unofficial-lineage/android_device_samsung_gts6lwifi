@@ -178,12 +178,6 @@
             "Multiplier": 0.001
         },
         {
-            "Name": "sec-pa-thermistor",
-            "Type": "UNKNOWN",
-            "Hidden": true,
-            "Multiplier": 0.001
-        },
-        {
             "Name": "skin-front",
             "Type": "UNKNOWN",
             "Hidden": true,
@@ -192,16 +186,14 @@
             "Combination": [
                 "sec-ap-thermistor",
                 "battery",
-                "ac",
-                "sec-pa-thermistor"
+                "ac"
             ],
             "Coefficient": [
-                "0.297681",
-                "0.213250",
-                "-0.002795",
-                "0.407237"
+                "0.340653",
+                "0.665184",
+                "-0.004124"
             ],
-            "Offset": 2880.1,
+            "Offset": 806.2,
             "Multiplier": 0.001
         },
         {
@@ -213,16 +205,14 @@
             "Combination": [
                 "sec-ap-thermistor",
                 "battery",
-                "ac",
-                "sec-pa-thermistor"
+                "ac"
             ],
             "Coefficient": [
-                "0.276954",
-                "0.371262",
-                "0.062073",
-                "0.213835"
+                "0.300516",
+                "0.578930",
+                "0.069002"
             ],
-            "Offset": 2313.8,
+            "Offset": 1844.7,
             "Multiplier": 0.001
         },
         {

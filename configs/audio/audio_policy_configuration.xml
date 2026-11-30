@@ -16,7 +16,7 @@
      See the License for the specific language governing permissions and
      limitations under the License.
 -->
-<!-- The audio policy of the stock firmware (audio_policy_configuration_sec.xml, T865XXU6DXE1),
+<!-- The audio policy of the stock firmware (audio_policy_configuration_sec.xml, T860XXU5DXJ1),
      adapted to the AOSP framework as in sm8250-common: Bluetooth A2DP goes through the
      Bluetooth audio HAL, the device type AOSP does not know (Built-In 2 Mic) is left out and
      the AOSP volume tables are included. USB audio devices stay with the primary HAL.
@@ -88,11 +88,6 @@
                 <mixPort name="voice_tx" role="source">
                     <profile name="" format="AUDIO_FORMAT_PCM_16_BIT"
                              samplingRates="8000 16000 48000" channelMasks="AUDIO_CHANNEL_OUT_MONO AUDIO_CHANNEL_OUT_STEREO"/>
-                </mixPort>
-                <mixPort name="incall_music_uplink" role="source" flags="AUDIO_OUTPUT_FLAG_INCALL_MUSIC">
-                    <profile name="" format="AUDIO_FORMAT_PCM_16_BIT"
-                             samplingRates="8000 16000 48000"
-                             channelMasks="AUDIO_CHANNEL_OUT_STEREO"/>
                 </mixPort>
                 <mixPort name="primary input" role="sink">
                     <profile name="" format="AUDIO_FORMAT_PCM_16_BIT"
@@ -182,7 +177,7 @@
                 <route type="mix" sink="USB Headset Out"
                        sources="primary output,deep_buffer,fast,direct_pcm,compressed_offload,hifi_playback"/>
                 <route type="mix" sink="Telephony Tx"
-                       sources="voice_tx,incall_music_uplink"/>
+                       sources="voice_tx"/>
                 <route type="mix" sink="primary input"
                        sources="Built-In Mic,Built-In Back Mic,BT SCO Headset Mic,FM Tuner,Aux Device In,USB Device In,USB Headset In,Telephony Rx"/>
                 <route type="mix" sink="hifi_input" sources="USB Device In,USB Headset In" />
