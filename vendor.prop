@@ -34,3 +34,7 @@ ro.vendor.audio.soundbooster.volume_tracking=true
 
 # Camera (stock): API1 clients take stills through the regular capture path
 camera.disable_zsl_mode=1
+
+# Radio (stock): none
+ro.carrier=wifi-only
+ro.radio.noril=yes

@@ -10,13 +10,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 # The stock HIDL CAS service is shipped from the stock vendor; keep base_vendor.mk
 # from adding the AOSP one, which installs to the same paths.
 TARGET_REQUIRES_HIDL_CAS_HAL := false
-$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base.mk)
 
 # Inherit from gts6lwifi device
 $(call inherit-product, device/samsung/gts6lwifi/device.mk)
 
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_tablet.mk)
+$(call inherit-product, vendor/lineage/config/common_full_tablet_wifionly.mk)
 
 PRODUCT_NAME := lineage_gts6lwifi
 PRODUCT_DEVICE := gts6lwifi

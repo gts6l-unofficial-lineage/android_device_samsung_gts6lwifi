@@ -5,6 +5,7 @@
 #
 
 TARGET_IS_TABLET := true
+TARGET_IS_WIFI-ONLY := true
 
 # Inherit from sm8150-common
 $(call inherit-product, device/samsung/sm8150-common/common.mk)
@@ -46,6 +47,9 @@ PRODUCT_PRODUCT_PROPERTIES += \
 # Thermal
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/thermal/thermal_info_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config.json
+
+# GMS
+WITH_GMS_COMMS_SUITE := false
 
 # Init
 PRODUCT_PACKAGES += \
