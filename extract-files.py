@@ -24,7 +24,6 @@ namespace_imports = [
     'hardware/qcom-caf/wlan',
     'hardware/samsung',
     'vendor/qcom/opensource/commonsys-intf/display',
-    'vendor/qcom/opensource/dataservices',
     'vendor/qcom/opensource/display',
     'vendor/samsung/sm8150-common',
 ]

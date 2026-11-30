@@ -65,7 +65,7 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
 # Keymaster: the stock libskeymaster4device of this model (see sm8150-common/common.mk)
-$(call soong_config_set,samsungVars,target_keymaster4_library,//vendor/samsung/gts6l:libskeymaster4device)
+$(call soong_config_set,samsungVars,target_keymaster4_library,//vendor/samsung/gts6lwifi:libskeymaster4device)
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/samsung/gts6lwifi/gts6lwifi-vendor.mk)
