@@ -5,8 +5,8 @@
 //
 
 prebuilt_etc {
-    name: "init.gts6l.rc",
-    src: "init.gts6l.rc",
+    name: "init.gts6lwifi.rc",
+    src: "init.gts6lwifi.rc",
     sub_dir: "init/hw",
     soc_specific: true,
 }

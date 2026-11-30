@@ -20,10 +20,10 @@ Project:
 The settings overlay carries an Android Open Source Project header.
 
 The init script, the S Pen input configuration, the VINTF entries and the audio
-effects and audio policy configuration are taken from the stock Samsung SM-T865 firmware
-(T865XXU6DXE1 vendor, T865XXU6DXJ1 system) and remain the property of their
-respective owners (Samsung, Qualcomm / The Linux Foundation, as stated in
-their headers).
+effects and audio policy configuration are taken from the stock Samsung SM-T865
+and SM-T860 firmware (T865XXU6DXE1 and T860XXU5DXJ1 vendor, T865XXU6DXJ1 system)
+and remain the property of their respective owners (Samsung, Qualcomm / The
+Linux Foundation, as stated in their headers).
 
 Written for this port by lunar-seal, with the assistance of an AI model (see the
 commit trailers): the touchscreen input configuration, the thermal
@@ -36,7 +36,7 @@ Other terms
 Not under the Apache License; the terms in the file header apply and the
 header must be kept:
 
-  - configs/audio/audio_effects.xml, init/init.gts6l.rc: copyright The Linux
+  - configs/audio/audio_effects.xml, init/init.gts6lwifi.rc: copyright The Linux
     Foundation, BSD-style licence (redistribution in source and binary form
     permitted under the conditions in the header; no patent licence).
 
@@ -46,8 +46,9 @@ is granted for them here beyond what their owners allow:
 
   - configs/idc/sec_e-pen.idc (T865XXU6DXJ1 system, usr/idc)
   - vintf/manifest.xml (entries from T865XXU6DXE1 vendor, etc/vintf)
-  - vendor.prop (values from T865XXU6DXE1 vendor build.prop / default.prop)
-  - proprietary-files.txt (file names of the T865XXU6DXE1 vendor image)
+  - vendor.prop (values from T865XXU6DXE1 and T860XXU5DXJ1 vendor build.prop /
+    default.prop)
+  - proprietary-files.txt (file names of the T860XXU5DXJ1 vendor image)
 
 Tables computed from stock values (T865XXU6DXE1 vendor image); the numbers are
 Samsung's tuning, the files and their format are written for this port:
@@ -60,5 +61,5 @@ Samsung's tuning, the files and their format are written for this port:
     config_autoBrightnessHbmAmbientLux); thermal brightness limits from
     etc/siop_gts6l_sm8150.xml.
   - configs/thermal/thermal_info_config.json: skin temperature estimate
-    (sensor weights and offsets) from etc/mercury.json; thresholds from
-    etc/siop_gts6l_sm8150.xml.
+    (sensor weights and offsets) from etc/mercury.json of the T860XXU5DXJ1 vendor
+    image; thresholds from etc/siop_gts6l_sm8150.xml.

@@ -27,7 +27,7 @@ PRODUCT_PACKAGES += \
     SoundBoosterStage \
     libsamsungSoundbooster_plus
 
-$(call soong_config_set,samsungAudioVars,soundbooster_dsp_library,//vendor/samsung/gts6l:lib_SoundBooster_ver_Quad_1000)
+$(call soong_config_set,samsungAudioVars,soundbooster_dsp_library,//vendor/samsung/gts6lwifi:lib_SoundBooster_ver_Quad_1000)
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml \
@@ -49,7 +49,7 @@ PRODUCT_COPY_FILES += \
 
 # Init
 PRODUCT_PACKAGES += \
-    init.gts6l.rc
+    init.gts6lwifi.rc
 
 # Input
 PRODUCT_COPY_FILES += \
@@ -68,4 +68,4 @@ PRODUCT_SOONG_NAMESPACES += \
 $(call soong_config_set,samsungVars,target_keymaster4_library,//vendor/samsung/gts6l:libskeymaster4device)
 
 # Inherit the proprietary files
-$(call inherit-product, vendor/samsung/gts6l/gts6l-vendor.mk)
+$(call inherit-product, vendor/samsung/gts6lwifi/gts6lwifi-vendor.mk)

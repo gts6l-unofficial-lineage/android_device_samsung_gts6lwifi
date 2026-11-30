@@ -4,7 +4,7 @@
     The provider registers ISehCameraProvider itself and aborts if that fails, so it is
     declared here; only its init "interface" line is removed.
     vendor.lineage.touch: interfaces the hardware/samsung touch service registers on
-    gts6l (fts1ba90a provides set_game_mode and singletap_enable; no glove, hover or keys).
+    gts6lwifi (fts1ba90a provides set_game_mode and singletap_enable; no glove, hover or keys).
 -->
 <manifest version="2.0" type="device">
     <hal format="hidl">

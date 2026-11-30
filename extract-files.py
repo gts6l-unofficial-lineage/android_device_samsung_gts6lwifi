@@ -114,7 +114,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'gts6l',
+    'gts6lwifi',
     'samsung',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,

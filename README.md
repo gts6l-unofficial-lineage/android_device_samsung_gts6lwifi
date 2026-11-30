@@ -1,11 +1,11 @@
-# Device tree for the Samsung Galaxy Tab S6 LTE (gts6l)
+# Device tree for the Samsung Galaxy Tab S6 Wi-Fi (gts6lwifi)
 
-LineageOS 24.0 device configuration for the Samsung Galaxy Tab S6 LTE (SM-T865).
+LineageOS 24.0 device configuration for the Samsung Galaxy Tab S6 Wi-Fi (SM-T860).
 Requires `android_device_samsung_sm8150-common` (see Dependencies below).
 
 | Basic                   | Spec Sheet                                         |
 |------------------------:|:---------------------------------------------------|
-| SoC                     | Qualcomm SM8150 Snapdragon 855                     |
+| SoC                     | Qualcomm SM8150P Snapdragon 855                    |
 | Display                 | 10.5" 2560x1600 Super AMOLED, S Pen                |
 | Fingerprint             | Optical under-display (Egis ET713)                 |
 | Cameras                 | 13 MP + 5 MP UW rear, 8 MP front                   |
@@ -13,15 +13,11 @@ Requires `android_device_samsung_sm8150-common` (see Dependencies below).
 
 ## Status
 
-Unofficial. Tested on SM-T865 with the T865XXU6DXE1 bootloader and vendor firmware.
-
-Working: boot, display, touch, S Pen, book cover (lid switch), optical under-display
-fingerprint, PIN/file-based encryption, Wi-Fi, Bluetooth, sensors, cameras, audio (all four
-speakers, routed by rotation, with the stock speaker tuning), hardware video decoding,
-GNSS, Widevine, WPA3, app freezer, GApps through addon.d. The modem boots and the SIM is
-detected.
-
-Not yet verified: mobile data and calls.
+Unofficial. Runs on one SM-T860 (stock firmware T860XXS5DWH1): installation, boot, Wi-Fi,
+Google apps and the KernelSU-Next variant were checked; most other functions have not been
+gone through on this model. The tree is a copy of `android_device_samsung_gts6l` (SM-T865,
+the LTE model) with the blobs and model-specific values of the SM-T860 firmware T860XXU5DXJ1
+and without the radio parts; see the status of that tree for what works there.
 
 ## Dependencies
 
