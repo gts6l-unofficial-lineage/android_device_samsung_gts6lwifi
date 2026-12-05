@@ -204,11 +204,20 @@ vendor/firmware/wlan/qca_cld/bdwlan.bin2
 # SoC blobs Samsung builds per model (the T860 copies differ from the T865 ones)
 
 # (SoC) Audio
+vendor/lib/hw/audio.primary.msmnile.so
+vendor/lib/liba2dpoffload.so
 vendor/lib/libacdb-fts.so
 vendor/lib/libacdbloader.so
 vendor/lib/libacdbrtac.so
 vendor/lib/libadiertac.so
 vendor/lib/libaudcal.so
+vendor/lib/libbatterylistener.so
+vendor/lib/libcirrusspkrprot.so
+vendor/lib/libexthwplugin.so
+vendor/lib/libhdmipassthru.so
+vendor/lib/libhfp.so
+vendor/lib/libsndmonitor.so
+vendor/lib/libspkrprot.so
 vendor/lib64/libacdb-fts.so
 vendor/lib64/libacdbloader.so
 vendor/lib64/libacdbrtac.so
@@ -249,6 +258,15 @@ vendor/lib64/libpdmapper.so
 
 # (SoC) Display (dlopen()ed by the qcom-caf SDM libraries)
 vendor/lib64/libsdedrm.so
+
+# (SoC) IPA (firmware; the image is loaded and authenticated as a set, so all of it moves)
+vendor/firmware/ipa_fws.b00
+vendor/firmware/ipa_fws.b01
+vendor/firmware/ipa_fws.b02
+vendor/firmware/ipa_fws.b03
+vendor/firmware/ipa_fws.b04
+vendor/firmware/ipa_fws.elf
+vendor/firmware/ipa_fws.mdt
 
 # (SoC) Keymaster
 vendor/lib64/libkeymaster_helper.so
